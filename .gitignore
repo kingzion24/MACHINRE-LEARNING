@@ -1,0 +1,11 @@
+# Downloaded or private sales data, and trained models
+data/
+models/
+
+__pycache__/
+*.egg-info/
+build/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
