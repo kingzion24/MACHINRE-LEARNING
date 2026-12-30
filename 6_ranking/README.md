@@ -9,9 +9,9 @@ The three examples each teach one of them:
 3. **Machines to inspect:** NDCG, and learning from pairs
 
 <!-- table:6_ranking -->
-| Example | Industry | Model | Measure | Score | Simple way | Verdict | Colab |
-|---|---|---|---|---|---|---|---|
-| [Which water pumps should the repair team visit first?](1_agriculture_pumps_to_visit) | agriculture and rural water | pointwise ranking with boosted trees | Broken pumps among the first 20 visits ↑ | **85.7%** | 59% (oldest first) | model wins | [open](https://colab.research.google.com/github/kingzion24/MACHINRE-LEARNING/blob/main/6_ranking/1_agriculture_pumps_to_visit/lesson.ipynb) |
-| [Which customers should the bank call first?](2_finance_who_to_call) | finance | gradient boosted trees, judged by gain | Yeses found by calling the top 20% ↑ | **47.8%** | 32.7% (earlier buyers first) | model wins | [open](https://colab.research.google.com/github/kingzion24/MACHINRE-LEARNING/blob/main/6_ranking/2_finance_who_to_call/lesson.ipynb) |
-| [Which machines should the engineer inspect first?](3_mining_machines_to_inspect) | mining | pairwise ranking (RankNet) | NDCG for the first 5 places ↑ | **0.811** | 0.328 (most worn first) | model wins | [open](https://colab.research.google.com/github/kingzion24/MACHINRE-LEARNING/blob/main/6_ranking/3_mining_machines_to_inspect/lesson.ipynb) |
+| Lesson (opens in Colab) | Industry | Model | Score, and the simple way | Result |
+|---|---|---|---|---|
+| [Which water pumps should the repair team visit first?](https://colab.research.google.com/github/kingzion24/MACHINRE-LEARNING/blob/main/6_ranking/1_agriculture_pumps_to_visit/lesson.ipynb) ([files](1_agriculture_pumps_to_visit)) | agriculture | pointwise ranking with boosted trees | Broken pumps among the first 20 visits ↑: **85.7%** or 59% (oldest first) | ✅ wins |
+| [Which customers should the bank call first?](https://colab.research.google.com/github/kingzion24/MACHINRE-LEARNING/blob/main/6_ranking/2_finance_who_to_call/lesson.ipynb) ([files](2_finance_who_to_call)) | finance | gradient boosted trees, judged by gain | Yeses found by calling the top 20% ↑: **47.8%** or 32.7% (earlier buyers first) | ✅ wins |
+| [Which machines should the engineer inspect first?](https://colab.research.google.com/github/kingzion24/MACHINRE-LEARNING/blob/main/6_ranking/3_mining_machines_to_inspect/lesson.ipynb) ([files](3_mining_machines_to_inspect)) | mining | pairwise ranking (RankNet) | NDCG for the first 5 places ↑: **0.811** or 0.328 (most worn first) | ✅ wins |
 <!-- end -->

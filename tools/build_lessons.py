@@ -77,15 +77,15 @@ def build(folder: str) -> dict:
 
 
 def table(results: dict, folders: list[str], base: str) -> str:
-    rows = ["| Example | Industry | Model | Measure | Score | Simple way | Verdict | Colab |",
-            "|---|---|---|---|---|---|---|---|"]
+    rows = ["| Lesson (opens in Colab) | Industry | Model | Score, and the simple way | Result |", "|---|---|---|---|---|"]
     for folder in folders:
         r = results[folder]
-        link = folder.removeprefix(base).lstrip("/")
+        files = folder.removeprefix(base).lstrip("/")
+        link = f"https://colab.research.google.com/github/{GITHUB}/blob/main/{folder}/lesson.ipynb"
         better = "↑" if r["better"] == "higher" else "↓"
-        rows.append(f"| [{r['title']}]({link}) | {r['industry']} | {r['model']} | {r['measure']} {better} | "
-                    f"**{r['score']}** | {r['simple']} ({r['simple_name']}) | {r['verdict']} | "
-                    f"[open](https://colab.research.google.com/github/{GITHUB}/blob/main/{folder}/lesson.ipynb) |")
+        mark = {"model wins": "✅ wins", "simple way wins": "❌ loses"}.get(r["verdict"], "➖ draws")
+        rows.append(f"| [{r['title']}]({link}) ([files]({files})) | {r['industry'].split(' and ')[0]} | {r['model']} | "
+                    f"{r['measure']} {better}: **{r['score']}** or {r['simple']} ({r['simple_name']}) | {mark} |")
     return "\n".join(rows)
 
 
