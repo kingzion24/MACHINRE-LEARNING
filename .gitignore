@@ -2,6 +2,9 @@
 data/
 models/
 
+# Charts saved when an example is run as a script
+output/
+
 __pycache__/
 *.egg-info/
 build/
